@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background-image: linear-gradient(to right, #1c288f, #25b0b4);
+    text-align: center;
+    color: #fff;
+}
+
+.container{
+    width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+
+}
+
+.titulo{
+    margin-bottom: 40px;
+}
+
+.input{
+    display: flex;
+    padding: 8px 28px 8px 8px;
+    margin: 18px 0;
+    outline: none;
+    border: none;
+    border-radius: 3px;
+}
+
+.botao{
+    margin-top: 24px;
+    padding: 10px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    background-color: #fafafaa1;
+    color: #161616;
+    font-weight: 700;
+}
+.botao:hover{
+    color: #fff;
+    background: #0011ff85;
+    transition: 0.3s ease;
+    font-weight: 700;
+}
+
+.container-nota{
+    width: 200px;
+    height: 180px;
+    margin-top: 60px;
+}
+
+.texto{
+    margin-top: 32px;
+}
+
+.hide{
+    display: none;
+}
+.aprovado{
+    display: none;
+}
+.reprovado{
+    display: none;
+}
+.invalido{
+    display: none;
+}
+
+.btn{
+    margin: 28px 0;
+}
+
+.limpar-btn{
+    padding: 10px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    background-color: #fafafaa1;
+    color: #161616;
+    font-weight: 700;
+}
+.limpar-btn:hover{
+    color: #fff;
+    background: #0011ff85;
+    transition: 0.3s ease;
+    font-weight: 700;
+}
+
+
